@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+<h2>Welcome to Dashboard</h2>
+<ul>
+    <li><a href="{{ url_for('files', filename='file1.pdf') }}">file1.pdf</a></li>
+    <li><a href="{{ url_for('files', filename='file2.xlsx') }}">file2.xlsx</a></li>
+    <li><a href="{{ url_for('page2') }}">Go to Page 2</a></li>
+</ul>
+</body>
+</html>
